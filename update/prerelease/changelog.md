@@ -4,9 +4,9 @@
 | --- | --- |
 | Module | openlist-runsv |
 | Channel | prerelease |
-| Module version | 4.2.11-beta.20261208 |
+| Module version | 4.2.11-beta.20261218 |
 | OpenList upstream | [beta](https://github.com/OpenListTeam/OpenList/releases/tag/beta) |
-| Upstream build time | 2026-12-08T10:51:48Z |
+| Upstream build time | 2026-12-18T15:33:49Z |
 
 The module version and versionCode are derived from the upstream OpenList release.
 The pre-release is published under the upstream rolling `beta` tag, so the asset
@@ -38,12 +38,12 @@ Requires [runsvdir-magisk](https://github.com/sorubedo/runsvdir-magisk) to be in
 ## SHA-256
 
 ```text
-fd2b3deaf88fec401675ee642535e871d49a2bd449404cf95e1c7a858181b1cd  openlist-runsv-4.2.11-beta.20261208-nomount-arm64-v8a.zip
-e65845916e71fee4af221290ec2232df379a423c250c8aeda9b6b229fa852f0c  openlist-runsv-4.2.11-beta.20261208-nomount-armeabi-v7a.zip
-b2a2f1dabe845239da159cd37062a08f8d77b04a1128d695a496914566c85d47  openlist-runsv-4.2.11-beta.20261208-nomount-x86_64.zip
-bf6ad493d53e7080f2dcc5691aa38789da9c151a40bb3162fce9576708641068  openlist-runsv-4.2.11-beta.20261208-nomount-x86.zip
-3915ea47321b05e8996e15dab69fc274ad26f8d0002e83a48701753f2f95cba5  openlist-runsv-4.2.11-beta.20261208-mount-arm64-v8a.zip
-89e5799ce40131ac5857db222b12e793c3474bd6596678f32131c24db9d9e790  openlist-runsv-4.2.11-beta.20261208-mount-armeabi-v7a.zip
-d94a2a113dbf1e4758e0ffa0a866f19d14b80e84f8201cda8323a1fd671b63f4  openlist-runsv-4.2.11-beta.20261208-mount-x86_64.zip
-8cb78669ac9d329efbeb8e4179d7c816d82dc6b688209bbf1d8188ea19c92f6e  openlist-runsv-4.2.11-beta.20261208-mount-x86.zip
+8c777a56e488ccb44c8181f66a6ff5b79e0c2c65cde8b67184ae6c019df46726  openlist-runsv-4.2.11-beta.20261218-nomount-arm64-v8a.zip
+44c8262d8e6ba3cfe2b69f5f07c9c8b8ca05ac5c6273767d2d4dfbe2cbdfc7d8  openlist-runsv-4.2.11-beta.20261218-nomount-armeabi-v7a.zip
+8f67264a24b953380bf990c588f07d3e98a27bd41a8e4f343253f1158ab4e19a  openlist-runsv-4.2.11-beta.20261218-nomount-x86_64.zip
+95be556a53ac30d31e5576a05b77963b2fbf089e89384ce0bb2672fd1dc4a076  openlist-runsv-4.2.11-beta.20261218-nomount-x86.zip
+2da8e7fb279d62e908c85c6d852d448878de6e40e4f8fd7bc6c10e47ee618f1d  openlist-runsv-4.2.11-beta.20261218-mount-arm64-v8a.zip
+9e746ed602423e419907d8ac8e6bc6d82560ea6f46b8c7e304173b6cd1bae7bf  openlist-runsv-4.2.11-beta.20261218-mount-armeabi-v7a.zip
+9602e29c4e33f96a9d6d90507550bb3fcfe9dd8f2d729ee8c8095158da7dcc27  openlist-runsv-4.2.11-beta.20261218-mount-x86_64.zip
+46aa429d848f0eb4e88b6aba39b23410f46d9e6811072d010bd596c9149553ca  openlist-runsv-4.2.11-beta.20261218-mount-x86.zip
 ```
