@@ -38,12 +38,12 @@ Requires [runsvdir-magisk](https://github.com/sorubedo/runsvdir-magisk) to be in
 ## SHA-256
 
 ```text
-8c777a56e488ccb44c8181f66a6ff5b79e0c2c65cde8b67184ae6c019df46726  openlist-runsv-4.2.11-beta.20261218-nomount-arm64-v8a.zip
-44c8262d8e6ba3cfe2b69f5f07c9c8b8ca05ac5c6273767d2d4dfbe2cbdfc7d8  openlist-runsv-4.2.11-beta.20261218-nomount-armeabi-v7a.zip
-8f67264a24b953380bf990c588f07d3e98a27bd41a8e4f343253f1158ab4e19a  openlist-runsv-4.2.11-beta.20261218-nomount-x86_64.zip
-95be556a53ac30d31e5576a05b77963b2fbf089e89384ce0bb2672fd1dc4a076  openlist-runsv-4.2.11-beta.20261218-nomount-x86.zip
-2da8e7fb279d62e908c85c6d852d448878de6e40e4f8fd7bc6c10e47ee618f1d  openlist-runsv-4.2.11-beta.20261218-mount-arm64-v8a.zip
-9e746ed602423e419907d8ac8e6bc6d82560ea6f46b8c7e304173b6cd1bae7bf  openlist-runsv-4.2.11-beta.20261218-mount-armeabi-v7a.zip
-9602e29c4e33f96a9d6d90507550bb3fcfe9dd8f2d729ee8c8095158da7dcc27  openlist-runsv-4.2.11-beta.20261218-mount-x86_64.zip
-46aa429d848f0eb4e88b6aba39b23410f46d9e6811072d010bd596c9149553ca  openlist-runsv-4.2.11-beta.20261218-mount-x86.zip
+172681999b6d50bab8cad40f82cadf92def54553c5b704201a425dd7fb3a3149  openlist-runsv-4.2.11-beta.20261218-nomount-arm64-v8a.zip
+1ce5faa254df1cb9791bc49db05f852130502c6012609ac4ec5685e55a9f96dd  openlist-runsv-4.2.11-beta.20261218-nomount-armeabi-v7a.zip
+b183750e6b05d85e195737d662a44597ebb6b0707bbba67b08c2cfe26dcf1da2  openlist-runsv-4.2.11-beta.20261218-nomount-x86_64.zip
+738497e3a83dc4477c265135ac443c43bfdd8162ab5039f0ce3915a171f80c7c  openlist-runsv-4.2.11-beta.20261218-nomount-x86.zip
+3fbed90cf12b6efc2c52435cf67bf1d91da68dac85d9fdf8d717c2f144a12468  openlist-runsv-4.2.11-beta.20261218-mount-arm64-v8a.zip
+24b7e4f09635ddbfd9ab6b9191f857a7706a1dc63210365c8bfe31f183c5958f  openlist-runsv-4.2.11-beta.20261218-mount-armeabi-v7a.zip
+ab082eb09cba874ea1ab39dbe730dec72bfe7154a8aafe78b7a4e07d232df6ca  openlist-runsv-4.2.11-beta.20261218-mount-x86_64.zip
+b03724f4e5ff2c0e949ea842c0b187b157694d60c68e4dcba7d41333ee273a82  openlist-runsv-4.2.11-beta.20261218-mount-x86.zip
 ```
