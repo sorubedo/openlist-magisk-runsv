@@ -1,6 +1,6 @@
 {
-  "version": "4.2.11-beta.20261220",
-  "versionCode": 261220016,
-  "zipUrl": "https://github.com/sorubedo/openlist-magisk-runsv/releases/download/beta/openlist-runsv-4.2.11-beta.20261220-mount-armeabi-v7a.zip",
+  "version": "4.2.11-beta.20261224",
+  "versionCode": 261224009,
+  "zipUrl": "https://github.com/sorubedo/openlist-magisk-runsv/releases/download/beta/openlist-runsv-4.2.11-beta.20261224-mount-armeabi-v7a.zip",
   "changelog": "https://raw.githubusercontent.com/sorubedo/openlist-magisk-runsv/main/update/prerelease/changelog.md"
 }
